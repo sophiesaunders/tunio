@@ -19,6 +19,7 @@
 		E4DF5B982C1933E300245A66 /* TuningLogic.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4DF5B972C1933E300245A66 /* TuningLogic.swift */; };
 		E4DF5B9A2C19F17F00245A66 /* ToggleSwitch.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4DF5B992C19F17F00245A66 /* ToggleSwitch.swift */; };
 		E4DF5B9C2C1B430900245A66 /* GentiumPlus-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = E4DF5B9B2C1B430900245A66 /* GentiumPlus-Regular.ttf */; };
+		E4DF5BA22C1B430900245A66 /* NotoMusic-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = E4DF5BA12C1B430900245A66 /* NotoMusic-Regular.ttf */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -36,6 +37,7 @@
 		E4DF5B972C1933E300245A66 /* TuningLogic.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TuningLogic.swift; sourceTree = "<group>"; };
 		E4DF5B992C19F17F00245A66 /* ToggleSwitch.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToggleSwitch.swift; sourceTree = "<group>"; };
 		E4DF5B9B2C1B430900245A66 /* GentiumPlus-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "GentiumPlus-Regular.ttf"; sourceTree = "<group>"; };
+		E4DF5BA12C1B430900245A66 /* NotoMusic-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NotoMusic-Regular.ttf"; sourceTree = "<group>"; };
 		E4DF5B9D2C1B433D00245A66 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -92,6 +94,7 @@
 				E44FABDA2C17E4EA00D1EB63 /* NoteMarkerViews.swift */,
 				E4CDA89E2C0E2E1B00518BBD /* Assets.xcassets */,
 				E4DF5B9B2C1B430900245A66 /* GentiumPlus-Regular.ttf */,
+				E4DF5BA12C1B430900245A66 /* NotoMusic-Regular.ttf */,
 				E4CDA8A02C0E2E1B00518BBD /* Tunio.entitlements */,
 				E4CDA8A12C0E2E1B00518BBD /* Preview Content */,
 			);
@@ -176,6 +179,7 @@
 			files = (
 				E4CDA8A32C0E2E1B00518BBD /* Preview Assets.xcassets in Resources */,
 				E4DF5B9C2C1B430900245A66 /* GentiumPlus-Regular.ttf in Resources */,
+				E4DF5BA22C1B430900245A66 /* NotoMusic-Regular.ttf in Resources */,
 				E4CDA89F2C0E2E1B00518BBD /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;

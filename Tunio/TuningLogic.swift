@@ -15,8 +15,9 @@ struct TunerData {
     var pitch: Float = 0.0
     var amplitude: Float = 0.0
     var octave: Int = 0
-    var noteFlat = "-"
-    var noteSharp = "-"
+    var noteFlat = "–"
+    var noteSharp = "–"
+    var noteIndex: Int? = nil  // 0 = C ... 11 = B; nil until a note is heard
     var distance: Float = 0.0
 }
 
@@ -35,8 +36,8 @@ class ToneDetector : ObservableObject, HasAudioEngine {
     private let maxBufferSize = 4
     
     let noteFrequencies: [Float] = [16.35, 17.32, 18.35, 19.45, 20.6, 21.83, 23.12, 24.5, 25.96, 27.5, 29.14, 30.87]
-    let noteNamesFlats = ["C", "C♯", "D", "D♯", "E", "F", "F♯", "G", "G♯", "A", "A♯", "B"]
-    let noteNamesSharps = ["C", "D♭", "D", "E♭", "E", "F", "G♭", "G", "A♭", "A", "B♭", "B"]
+    let noteNamesSharps = ["C", "C♯", "D", "D♯", "E", "F", "F♯", "G", "G♯", "A", "A♯", "B"]
+    let noteNamesFlats = ["C", "D♭", "D", "E♭", "E", "F", "G♭", "G", "A♭", "A", "B♭", "B"]
     
     init() {
         guard let inputTmp = engine.input else { fatalError() }
@@ -102,6 +103,7 @@ class ToneDetector : ObservableObject, HasAudioEngine {
         }
         data.noteFlat = noteNamesFlats[index]
         data.noteSharp = noteNamesSharps[index]
+        data.noteIndex = index
         
         // DISTANCE: This is how far we are from our note.
         // There are 1200 musical "cents" in an octave.

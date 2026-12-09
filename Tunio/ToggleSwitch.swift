@@ -7,33 +7,33 @@
 
 import SwiftUI
 
+/// Two-segment ♭ | ♯ picker for how accidentals are spelled.
 struct ToggleSwitch: View {
-    @Binding var toggleOn: Bool
-    
+    @Binding var toggleOn: Bool   // true = sharps
+
     var body: some View {
-        VStack () {
-            ZStack {
-                Capsule()
-                    .frame(width:40,height:22)
-                    .foregroundColor(Color("DarkerGray"))
-                ZStack{
-                    Circle()
-                        .frame(width:20, height:20)
-                        .foregroundColor(.white)
-                    Text(toggleOn ? "#" : "♭")
-                        .foregroundColor(.black)
-                        .font(Font.custom("GentiumPlus", size:15))
-                }
-                .shadow(color: .black.opacity(0.14), radius: 4, x: 0, y: 2)
-                .offset(x: toggleOn ? 8 : -8)
-                .padding(24)
-                .animation(Animation.spring, value: toggleOn)
-            }
-            .onTapGesture {
-                self.toggleOn.toggle()
-            }
+        HStack(spacing: 0) {
+            segment("♭", label: "Show flats", selected: !toggleOn) { toggleOn = false }
+            segment("♯", label: "Show sharps", selected: toggleOn) { toggleOn = true }
         }
-        .padding(.top)
-        .frame(height: 30)
+        .padding(4)
+        .background(Palette.card, in: Capsule())
+        .overlay(Capsule().stroke(Palette.border))
+        .animation(.spring(duration: 0.25), value: toggleOn)
+    }
+
+    private func segment(_ symbol: String, label: String, selected: Bool,
+                         action: @escaping () -> Void) -> some View {
+        Button(action: action) {
+            Text(symbol)
+                .font(.custom("GentiumPlus", size: 22))
+                .foregroundStyle(selected ? Color.white : Palette.ink)
+                .frame(width: 48, height: 40)
+                .background(selected ? Palette.orangeDeep : Color.clear, in: Capsule())
+                .contentShape(Capsule())
+        }
+        .buttonStyle(.plain)
+        .accessibilityLabel(label)
+        .accessibilityAddTraits(selected ? .isSelected : [])
     }
 }

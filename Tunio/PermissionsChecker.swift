@@ -26,7 +26,7 @@ class PermissionsChecker {
             do {
                 Settings.bufferLength = .short
                 try AVAudioSession.sharedInstance().setPreferredIOBufferDuration(Settings.bufferLength.duration)
-                try AVAudioSession.sharedInstance().setCategory(.playAndRecord, mode: .default, options: [.defaultToSpeaker, .mixWithOthers, .allowBluetooth])
+                try AVAudioSession.sharedInstance().setCategory(.playAndRecord, mode: .default, options: [.defaultToSpeaker, .mixWithOthers, .allowBluetoothHFP])
                 try AVAudioSession.sharedInstance().setActive(true)
             } catch {
                 print("Failed to configure AVAudioSession.")
