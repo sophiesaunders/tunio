@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+
+# Xcode per-user state
+xcuserdata/
+*.xcuserstate
+
+# Xcode workspace checks (machine generated)
+Tunio.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist
+
+# Build output
+build/
+DerivedData/
