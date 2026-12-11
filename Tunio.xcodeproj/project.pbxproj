@@ -9,7 +9,6 @@
 /* Begin PBXBuildFile section */
 		E44FABD32C1272EA00D1EB63 /* AudioKit in Frameworks */ = {isa = PBXBuildFile; productRef = E44FABD22C1272EA00D1EB63 /* AudioKit */; };
 		E44FABD62C12744600D1EB63 /* SoundpipeAudioKit in Frameworks */ = {isa = PBXBuildFile; productRef = E44FABD52C12744600D1EB63 /* SoundpipeAudioKit */; };
-		E44FABD92C13678900D1EB63 /* AudioKitUI in Frameworks */ = {isa = PBXBuildFile; productRef = E44FABD82C13678900D1EB63 /* AudioKitUI */; };
 		E44FABDB2C17E4EA00D1EB63 /* NoteMarkerViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = E44FABDA2C17E4EA00D1EB63 /* NoteMarkerViews.swift */; };
 		E44FABDD2C17E59700D1EB63 /* PermissionsChecker.swift in Sources */ = {isa = PBXBuildFile; fileRef = E44FABDC2C17E59700D1EB63 /* PermissionsChecker.swift */; };
 		E4CDA89B2C0E2E1800518BBD /* TunioApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4CDA89A2C0E2E1800518BBD /* TunioApp.swift */; };
@@ -47,7 +46,6 @@
 			buildActionMask = 2147483647;
 			files = (
 				E44FABD62C12744600D1EB63 /* SoundpipeAudioKit in Frameworks */,
-				E44FABD92C13678900D1EB63 /* AudioKitUI in Frameworks */,
 				E44FABD32C1272EA00D1EB63 /* AudioKit in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -128,7 +126,6 @@
 			packageProductDependencies = (
 				E44FABD22C1272EA00D1EB63 /* AudioKit */,
 				E44FABD52C12744600D1EB63 /* SoundpipeAudioKit */,
-				E44FABD82C13678900D1EB63 /* AudioKitUI */,
 			);
 			productName = tunio;
 			productReference = E4CDA8972C0E2E1800518BBD /* Tunio.app */;
@@ -161,7 +158,6 @@
 			packageReferences = (
 				E44FABD12C1272EA00D1EB63 /* XCRemoteSwiftPackageReference "AudioKit" */,
 				E44FABD42C12744600D1EB63 /* XCRemoteSwiftPackageReference "SoundpipeAudioKit" */,
-				E44FABD72C13678900D1EB63 /* XCRemoteSwiftPackageReference "AudioKitUI" */,
 			);
 			productRefGroup = E4CDA8982C0E2E1800518BBD /* Products */;
 			projectDirPath = "";
@@ -443,14 +439,6 @@
 				minimumVersion = 5.6.1;
 			};
 		};
-		E44FABD72C13678900D1EB63 /* XCRemoteSwiftPackageReference "AudioKitUI" */ = {
-			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/AudioKit/AudioKitUI.git";
-			requirement = {
-				kind = upToNextMajorVersion;
-				minimumVersion = 0.3.7;
-			};
-		};
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
@@ -463,11 +451,6 @@
 			isa = XCSwiftPackageProductDependency;
 			package = E44FABD42C12744600D1EB63 /* XCRemoteSwiftPackageReference "SoundpipeAudioKit" */;
 			productName = SoundpipeAudioKit;
-		};
-		E44FABD82C13678900D1EB63 /* AudioKitUI */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = E44FABD72C13678900D1EB63 /* XCRemoteSwiftPackageReference "AudioKitUI" */;
-			productName = AudioKitUI;
 		};
 /* End XCSwiftPackageProductDependency section */
 	};

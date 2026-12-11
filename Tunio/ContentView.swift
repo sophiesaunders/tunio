@@ -6,7 +6,6 @@
 //
 
 import AudioKit
-import AudioKitUI
 import SwiftUI
 
 struct ContentView: View {

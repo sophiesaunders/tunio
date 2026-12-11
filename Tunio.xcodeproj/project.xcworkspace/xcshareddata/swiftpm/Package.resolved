@@ -1,5 +1,5 @@
 {
-  "originHash" : "99d78d4992b57ea0a93ab3f975ed521e77e490a622ff8ab4d754a8346992f031",
+  "originHash" : "87e3764c0565e7a34c958977d801d2f500f751f5e126400583ccd683065bf101",
   "pins" : [
     {
       "identity" : "audiokit",
@@ -17,24 +17,6 @@
       "state" : {
         "revision" : "c33dac0f581e4ef5bf179e550394f3152aafabfd",
         "version" : "5.7.0"
-      }
-    },
-    {
-      "identity" : "audiokitui",
-      "kind" : "remoteSourceControl",
-      "location" : "https://github.com/AudioKit/AudioKitUI.git",
-      "state" : {
-        "revision" : "1a61e8a96c7ee24c3e5abe06dc3334a31fd7571d",
-        "version" : "0.3.7"
-      }
-    },
-    {
-      "identity" : "controls",
-      "kind" : "remoteSourceControl",
-      "location" : "https://github.com/AudioKit/Controls.git",
-      "state" : {
-        "revision" : "4dd10370125af7f1e26d7a71b2c5929bb3c95087",
-        "version" : "1.1.4"
       }
     },
     {
