@@ -42,13 +42,17 @@ This project is certainly still a work in progress, so stay tuned for more upcom
 
 ### Short-term: Tuner
 - Bug: iOS sound input freezes after sitting in background.
+- Reset the display (note, octave, Hz, cents, staff, needle) back to its starting "listening" state after a period of silence or only quiet sounds, instead of showing the last note forever.
+- Re-test after the redesign: flute, guitar, voice, background noise (only picked up above a reasonable volume), and a tone generator across many octaves to check precision.
 
 ### Long-term: Brainstorm
 - Add a sustained note mode (user selects the note, the app plays a tone).
 - Add a metronome mode (user selects bpm and optionally number of beats per measure).
 - Add walkthrough mode for string instruments (guitar, ukulele) where it walks you through tuning each string in order and goes to the next once each one is in-tune.
 - Add unit tests.
-- Post on the app store.
+- Post on the App Store:
+  - Write a privacy policy (audio is processed on-device and never stored or sent anywhere).
+  - Validate the layout on many screen sizes: small and large iPhones, iPad, landscape, and Mac windows of different shapes.
 
 ## Current UI
 
