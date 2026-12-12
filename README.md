@@ -42,7 +42,6 @@ This project is certainly still a work in progress, so stay tuned for more upcom
 
 ### Short-term: Tuner
 - Bug: iOS sound input freezes after sitting in background.
-- Take new screenshots for this doc.
 
 ### Long-term: Brainstorm
 - Add a sustained note mode (user selects the note, the app plays a tone).
@@ -53,8 +52,12 @@ This project is certainly still a work in progress, so stay tuned for more upcom
 
 ## Current UI
 
-<span>
-	<img src="Tunio/Images/IMG_3228.PNG" alt="Tunio UI - Flats" style="height: 500px;"/>
-	<img src="Tunio/Images/IMG_3230.PNG" alt="Tunio UI - Sharps" style="height: 500px;"/>
-	<img src="Tunio/Images/IMG_3231.PNG" alt="Tunio UI - In tune (tone generator)" style="height: 500px;"/>
-</span>
+<p>
+	<img src="Tunio/Images/tunio-listening.png" alt="Tunio waiting for a note" style="height: 500px;"/>
+	<img src="Tunio/Images/tunio-in-tune.png" alt="Tunio showing A4 in tune" style="height: 500px;"/>
+	<img src="Tunio/Images/tunio-sharp.png" alt="Tunio showing B flat 4, a little sharp" style="height: 500px;"/>
+</p>
+
+On a wide window (macOS), the layout switches to two columns:
+
+<img src="Tunio/Images/tunio-mac.png" alt="Tunio on macOS in a wide window, showing G sharp 5 in tune" style="width: 800px;"/>
